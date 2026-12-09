@@ -1,0 +1,151 @@
+Year,Country,Region,CO2_Mt,CO2_per_capita,Continent,CO2,CO2_Emissions
+2000,China,Asia,3400.0,2.698,Asia,3400.0,3400.0
+2001,China,Asia,3553.0,2.797,Asia,3553.0,3553.0
+2002,China,Asia,3712.88,2.9,Asia,3712.88,3712.88
+2003,China,Asia,3879.96,3.007,Asia,3879.96,3879.96
+2004,China,Asia,4054.56,3.117,Asia,4054.56,4054.56
+2005,China,Asia,4237.02,3.231,Asia,4237.02,4237.02
+2006,China,Asia,4427.68,3.35,Asia,4427.68,4427.68
+2007,China,Asia,4626.93,3.473,Asia,4626.93,4626.93
+2008,China,Asia,4835.14,3.6,Asia,4835.14,4835.14
+2009,China,Asia,5052.72,3.733,Asia,5052.72,5052.72
+2010,China,Asia,5280.1,3.87,Asia,5280.1,5280.1
+2011,China,Asia,5517.7,4.012,Asia,5517.7,5517.7
+2012,China,Asia,5766.0,4.159,Asia,5766.0,5766.0
+2013,China,Asia,6025.47,4.312,Asia,6025.47,6025.47
+2014,China,Asia,6296.61,4.47,Asia,6296.61,6296.61
+2015,China,Asia,6579.96,4.634,Asia,6579.96,6579.96
+2016,China,Asia,6876.06,4.804,Asia,6876.06,6876.06
+2017,China,Asia,7185.48,4.98,Asia,7185.48,7185.48
+2018,China,Asia,7508.83,5.163,Asia,7508.83,7508.83
+2019,China,Asia,7846.73,5.353,Asia,7846.73,7846.73
+2020,China,Asia,8199.83,5.549,Asia,8199.83,8199.83
+2021,China,Asia,8568.82,5.753,Asia,8568.82,8568.82
+2022,China,Asia,8954.42,5.964,Asia,8954.42,8954.42
+2023,China,Asia,9357.37,6.183,Asia,9357.37,9357.37
+2024,China,Asia,9778.45,6.41,Asia,9778.45,9778.45
+2000,United States,North America,5800.0,20.567,North America,5800.0,5800.0
+2001,United States,North America,5811.6,20.445,North America,5811.6,5811.6
+2002,United States,North America,5823.22,20.323,North America,5823.22,5823.22
+2003,United States,North America,5834.87,20.202,North America,5834.87,5834.87
+2004,United States,North America,5846.54,20.082,North America,5846.54,5846.54
+2005,United States,North America,5858.23,19.962,North America,5858.23,5858.23
+2006,United States,North America,5869.95,19.844,North America,5869.95,5869.95
+2007,United States,North America,5881.69,19.726,North America,5881.69,5881.69
+2008,United States,North America,5893.45,19.608,North America,5893.45,5893.45
+2009,United States,North America,5905.24,19.491,North America,5905.24,5905.24
+2010,United States,North America,5917.05,19.375,North America,5917.05,5917.05
+2011,United States,North America,5928.88,19.26,North America,5928.88,5928.88
+2012,United States,North America,5940.74,19.145,North America,5940.74,5940.74
+2013,United States,North America,5952.62,19.031,North America,5952.62,5952.62
+2014,United States,North America,5964.53,18.918,North America,5964.53,5964.53
+2015,United States,North America,5976.46,18.806,North America,5976.46,5976.46
+2016,United States,North America,5988.41,18.694,North America,5988.41,5988.41
+2017,United States,North America,6000.39,18.582,North America,6000.39,6000.39
+2018,United States,North America,6012.39,18.472,North America,6012.39,6012.39
+2019,United States,North America,6024.41,18.362,North America,6024.41,6024.41
+2020,United States,North America,6036.46,18.253,North America,6036.46,6036.46
+2021,United States,North America,6048.53,18.144,North America,6048.53,6048.53
+2022,United States,North America,6060.63,18.036,North America,6060.63,6060.63
+2023,United States,North America,6072.75,17.929,North America,6072.75,6072.75
+2024,United States,North America,6084.9,17.822,North America,6084.9,6084.9
+2000,India,Asia,1000.0,0.952,Asia,1000.0,1000.0
+2001,India,Asia,1045.0,0.987,Asia,1045.0,1045.0
+2002,India,Asia,1092.02,1.024,Asia,1092.02,1092.02
+2003,India,Asia,1141.17,1.061,Asia,1141.17,1141.17
+2004,India,Asia,1192.52,1.1,Asia,1192.52,1192.52
+2005,India,Asia,1246.18,1.14,Asia,1246.18,1246.18
+2006,India,Asia,1302.26,1.182,Asia,1302.26,1302.26
+2007,India,Asia,1360.86,1.226,Asia,1360.86,1360.86
+2008,India,Asia,1422.1,1.271,Asia,1422.1,1422.1
+2009,India,Asia,1486.1,1.317,Asia,1486.1,1486.1
+2010,India,Asia,1552.97,1.366,Asia,1552.97,1552.97
+2011,India,Asia,1622.85,1.416,Asia,1622.85,1622.85
+2012,India,Asia,1695.88,1.468,Asia,1695.88,1695.88
+2013,India,Asia,1772.2,1.522,Asia,1772.2,1772.2
+2014,India,Asia,1851.94,1.578,Asia,1851.94,1851.94
+2015,India,Asia,1935.28,1.635,Asia,1935.28,1935.28
+2016,India,Asia,2022.37,1.696,Asia,2022.37,2022.37
+2017,India,Asia,2113.38,1.758,Asia,2113.38,2113.38
+2018,India,Asia,2208.48,1.822,Asia,2208.48,2208.48
+2019,India,Asia,2307.86,1.889,Asia,2307.86,2307.86
+2020,India,Asia,2411.71,1.959,Asia,2411.71,2411.71
+2021,India,Asia,2520.24,2.03,Asia,2520.24,2520.24
+2022,India,Asia,2633.65,2.105,Asia,2633.65,2633.65
+2023,India,Asia,2752.17,2.182,Asia,2752.17,2752.17
+2024,India,Asia,2876.01,2.262,Asia,2876.01,2876.01
+2000,Germany,Europe,850.0,10.366,Europe,850.0,850.0
+2001,Germany,Europe,839.8,10.16,Europe,839.8,839.8
+2002,Germany,Europe,829.72,9.959,Europe,829.72,829.72
+2003,Germany,Europe,819.77,9.761,Europe,819.77,819.77
+2004,Germany,Europe,809.93,9.567,Europe,809.93,809.93
+2005,Germany,Europe,800.21,9.378,Europe,800.21,800.21
+2006,Germany,Europe,790.61,9.191,Europe,790.61,790.61
+2007,Germany,Europe,781.12,9.009,Europe,781.12,781.12
+2008,Germany,Europe,771.75,8.83,Europe,771.75,771.75
+2009,Germany,Europe,762.49,8.655,Europe,762.49,762.49
+2010,Germany,Europe,753.34,8.483,Europe,753.34,753.34
+2011,Germany,Europe,744.3,8.315,Europe,744.3,744.3
+2012,Germany,Europe,735.36,8.15,Europe,735.36,735.36
+2013,Germany,Europe,726.54,7.988,Europe,726.54,726.54
+2014,Germany,Europe,717.82,7.83,Europe,717.82,717.82
+2015,Germany,Europe,709.21,7.675,Europe,709.21,709.21
+2016,Germany,Europe,700.7,7.522,Europe,700.7,700.7
+2017,Germany,Europe,692.29,7.373,Europe,692.29,692.29
+2018,Germany,Europe,683.98,7.227,Europe,683.98,683.98
+2019,Germany,Europe,675.77,7.083,Europe,675.77,675.77
+2020,Germany,Europe,667.66,6.943,Europe,667.66,667.66
+2021,Germany,Europe,659.65,6.805,Europe,659.65,659.65
+2022,Germany,Europe,651.74,6.67,Europe,651.74,651.74
+2023,Germany,Europe,643.92,6.538,Europe,643.92,643.92
+2024,Germany,Europe,636.19,6.408,Europe,636.19,636.19
+2000,Brazil,South America,330.0,1.886,South America,330.0,330.0
+2001,Brazil,South America,336.6,1.908,South America,336.6,336.6
+2002,Brazil,South America,343.33,1.931,South America,343.33,343.33
+2003,Brazil,South America,350.2,1.954,South America,350.2,350.2
+2004,Brazil,South America,357.2,1.977,South America,357.2,357.2
+2005,Brazil,South America,364.35,2.001,South America,364.35,364.35
+2006,Brazil,South America,371.63,2.024,South America,371.63,371.63
+2007,Brazil,South America,379.07,2.049,South America,379.07,379.07
+2008,Brazil,South America,386.65,2.073,South America,386.65,386.65
+2009,Brazil,South America,394.38,2.098,South America,394.38,394.38
+2010,Brazil,South America,402.27,2.123,South America,402.27,402.27
+2011,Brazil,South America,410.31,2.148,South America,410.31,410.31
+2012,Brazil,South America,418.52,2.173,South America,418.52,418.52
+2013,Brazil,South America,426.89,2.199,South America,426.89,426.89
+2014,Brazil,South America,435.43,2.226,South America,435.43,435.43
+2015,Brazil,South America,444.14,2.252,South America,444.14,444.14
+2016,Brazil,South America,453.02,2.279,South America,453.02,453.02
+2017,Brazil,South America,462.08,2.306,South America,462.08,462.08
+2018,Brazil,South America,471.32,2.333,South America,471.32,471.32
+2019,Brazil,South America,480.75,2.361,South America,480.75,480.75
+2020,Brazil,South America,490.36,2.389,South America,490.36,490.36
+2021,Brazil,South America,500.17,2.418,South America,500.17,500.17
+2022,Brazil,South America,510.17,2.446,South America,510.17,510.17
+2023,Brazil,South America,520.38,2.476,South America,520.38,520.38
+2024,Brazil,South America,530.78,2.505,South America,530.78,530.78
+2000,Japan,Asia,1200.0,9.449,Asia,1200.0,1200.0
+2001,Japan,Asia,1194.0,9.327,Asia,1194.0,1194.0
+2002,Japan,Asia,1188.03,9.207,Asia,1188.03,1188.03
+2003,Japan,Asia,1182.09,9.088,Asia,1182.09,1182.09
+2004,Japan,Asia,1176.18,8.971,Asia,1176.18,1176.18
+2005,Japan,Asia,1170.3,8.855,Asia,1170.3,1170.3
+2006,Japan,Asia,1164.45,8.741,Asia,1164.45,1164.45
+2007,Japan,Asia,1158.62,8.628,Asia,1158.62,1158.62
+2008,Japan,Asia,1152.83,8.517,Asia,1152.83,1152.83
+2009,Japan,Asia,1147.07,8.407,Asia,1147.07,1147.07
+2010,Japan,Asia,1141.33,8.299,Asia,1141.33,1141.33
+2011,Japan,Asia,1135.63,8.192,Asia,1135.63,1135.63
+2012,Japan,Asia,1129.95,8.086,Asia,1129.95,1129.95
+2013,Japan,Asia,1124.3,7.982,Asia,1124.3,1124.3
+2014,Japan,Asia,1118.68,7.879,Asia,1118.68,1118.68
+2015,Japan,Asia,1113.08,7.777,Asia,1113.08,1113.08
+2016,Japan,Asia,1107.52,7.677,Asia,1107.52,1107.52
+2017,Japan,Asia,1101.98,7.578,Asia,1101.98,1101.98
+2018,Japan,Asia,1096.47,7.48,Asia,1096.47,1096.47
+2019,Japan,Asia,1090.99,7.384,Asia,1090.99,1090.99
+2020,Japan,Asia,1085.53,7.288,Asia,1085.53,1085.53
+2021,Japan,Asia,1080.1,7.194,Asia,1080.1,1080.1
+2022,Japan,Asia,1074.7,7.102,Asia,1074.7,1074.7
+2023,Japan,Asia,1069.33,7.01,Asia,1069.33,1069.33
+2024,Japan,Asia,1063.98,6.92,Asia,1063.98,1063.98
